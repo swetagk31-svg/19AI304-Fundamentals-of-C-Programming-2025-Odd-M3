@@ -4,7 +4,7 @@
 ## 6. Implementation of string manipulation.
 # Ex.No:11
   Formulate a C program to convert a given decimal number into its binary equivalent and display it.
-# Date : 27/11/2025
+# Date : 07/10/2026
 # Aim:
 To formulate a C program to convert a decimal number into its binary equivalent and display it.
 # Algorithm:
@@ -78,7 +78,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd-M3
 # IAPR-3- Module 3 - FoC
-# Date:27/11/2025
+# Date:07/10/2026
 # Ex.No:12
   Develop a C program to read a matrix and find its saddle point. A saddle point is an element that is the minimum in its row and also the maximum in its column. If such an element exists, display its position and value.
 # Date : 
@@ -202,7 +202,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd-M3
 # IAPR-3- Module 3 - FoC
-# Date:27/11/2025
+# Date:07/10/2026
 # Ex.No:13
   Formulate a C program to reverse a string entered by the user and display the reversed string.
 # Date : 
@@ -278,7 +278,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 
 # Ex.No:14
   Formulate a C program to count the frequency of each character in a given string and display the count of every character.
-# Date : 27/11/2025
+# Date : 07/10/2026
 # Aim:
   To formulate a C program that accepts a string from the user and calculates the frequency of each character in the string.
 # Algorithm:
@@ -351,7 +351,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd-M3
 # IAPR-3- Module 3 - FoC
-# Date: 27/11/2025
+# Date: 07/10/2026
 # Ex.No:15
   Formulate a C program to remove duplicate words from a given string and display the string with only unique words.
 # Date : 
